@@ -8,13 +8,13 @@ To elaborate, armour stats come in only four sets: Platemail/Scalemail, Chainmai
 
 Named characters, specific creatures, and otherwise non-templates who are ready for stompin'. Those who can wear armour are given empty visual slots so it doesn't clip with their NPC model.
 
-* Red Prince (insertwhatmailhere)
-* Sadha
+* Red Prince (Scalemail)
+* Sadha (Civilian)
 * Dragons
-* Slane the Dragon Knight
+* Slane the Dragon Knight (Chainmail)
 * Ultimate Incarnate
-* Almira
-* Rhino (WIP)
+* Almira (Cloth)
+* Rhino - has a [collision] version that has a small collision radius for easier navigation
 
 ## Giant Templates
 
