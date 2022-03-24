@@ -11,6 +11,7 @@ Named characters, specific creatures, and otherwise non-templates who are ready 
 * Red Prince (insertwhatmailhere)
 * Sadha
 * Dragons
+* Slane the Dragon Knight
 * Ultimate Incarnate
 * Almira
 * Rhino (WIP)
