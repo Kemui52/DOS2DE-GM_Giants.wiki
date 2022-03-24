@@ -1,4 +1,4 @@
-This is the wiki, where I'll try to document my mods so you can see what's in 'em.
+This is the wiki, where I'll try to document my mods so you can see what's in 'em. Please view the list to the right to navigate the pages.
 
 ## Known Issues
 
