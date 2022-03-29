@@ -10,6 +10,7 @@ This is the wiki, where I'll try to document my mods so you can see what's in 'e
 Care was taken to remove unnecessary overrides in the stats, but others are still present for one reason or another.
 
 * The two Game Master dragon RootTemplates, because I can't undo RootTemplate overrides.
+* The dragons' weapon because they're originally spec'd for Strength, but the weapon was Finesse.
 * The All-In skill, because I thought I was using it but I changed my mind. I'll prolly remove this.
 * All versions of Overpower, because I hated how desync'd its original audio was.
 * Many, many creature RootTemplates for GM and Story, because I'm fixing all the erroneous explosion models.
