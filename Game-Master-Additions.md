@@ -4,6 +4,8 @@ Found under the ***Other*** category. Controllable NPCs designed to take on a ra
 
 To elaborate, armour stats come in only four sets: Platemail/Scalemail, Chainmail/Leather, Cloth, and Civilian. (Civilian "armour" is available with Zarkavian Mods - GM Assets.) You can figure out the numbers easily enough by equipping them to a regular, non-giant character to see what the numbers are, then type them into the giant's sheet. When you confirm it, the numbers will increase from what you entered because giants get a 50% boost to their armours.
 
+(I'll probably fix this so it's automatic if l can, managing the numbers is tricky)
+
 ## Giant Characters
 
 Named characters, specific creatures, and otherwise non-templates who are ready for stompin'. Those who can wear armour are given empty visual slots so it doesn't clip with their NPC model.
