@@ -1,29 +1,33 @@
 # Monsters
 
-Found under the ***Other*** category. Controllable NPCs designed to take on a rampage (mostly) out of the box. Comes with various skills tailored to their unique sizes as well as auto-leveling stats. However, most of the humanoids who can wear armour are given no armour stats so it's easier to define the specifics yourself (e.g. manually applying the numbers depending on whether you want the Red Prince shirtless or fully dressed).
+Found under the ***Other*** category. Controllable NPCs designed to take on a rampage out of the box. Comes with various skills tailored to their unique sizes as well as auto-leveling stats. All humanoids can wear armour, but due to the way GM mode handles NPCs, they are given empty Visual slots so you can hide any body parts that are overlapping each other. Those that spawn with Visual armour are given invisible equipment to set up the defense values for you.
 
-To elaborate, armour stats come in only four sets: Platemail/Scalemail, Chainmail/Leather, Cloth, and Civilian. (Civilian "armour" is available with Zarkavian Mods - GM Assets.) You can figure out the numbers easily enough by equipping them to a regular, non-giant character to see what the numbers are, then type them into the giant's sheet. When you confirm it, the numbers will increase from what you entered because giants get a 50% boost to their armours.
-
-(I'll probably fix this so it's automatic if l can, managing the numbers is tricky)
+Due to GM mode being quite stupid, helmets/hats cannot be equipped. It might look like it works, but it is inconsistent.
 
 ## Giant Characters
 
-Named characters, specific creatures, and otherwise non-templates who are ready for stompin'. Those who can wear armour are given empty visual slots so it doesn't clip with their NPC model.
+Named characters, specific creatures, and otherwise non-templates who are ready for stompin'.
 
-* Red Prince (Scalemail)
-* Sadha (Civilian)
+* Red Prince
+* Sadha
 * Dragons
-* Slane the Dragon Knight (Chainmail)
-* Ultimate Incarnate
-* Almira (Cloth)
+* Slane the Dragon Knight
+* Ultimate Incarnate - a self-infusing incarnate. Has two dummy skills that you should remove so the added skills take their place
+* Almira
 * Rhino - has a [collision] version that has a small collision radius for easier navigation
 
 ## Giant Templates
 
-Race bases for creating a custom look for a giant. These also come with empty visual slots so you can equip armours.
+Race bases for creating a custom look for a giant.
 
 * Undead Lizards
+* Yes, I'll add the rest eventually
 
 # Items
 
-Found under the ***Quest Items*** category. These are amulets, rings, and belts to apply stats and visual FX to a character, such as invulnerability or status immunity.
+Found under the ***Quest Items*** category. These are amulets, rings, and other stuff to apply stats and visual FX to a character, such as invulnerability or status immunity. The fake armours can be found here, as well, in case you want to add VisualSet armours to someone.
+
+## Immunity Equipment
+
+* Invulnerability Amulet
+* Immunity Ring
