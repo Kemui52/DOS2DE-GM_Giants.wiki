@@ -11,7 +11,8 @@ This is the wiki, where I'll try to document my mods so you can see what's in 'e
 Care was taken to remove unnecessary overrides in the stats, but others are still present for one reason or another.
 
 * The two Game Master dragon RootTemplates, because I can't undo RootTemplate overrides.
-* The dragons' weapon because they're originally spec'd for Strength, but the weapon was Finesse.
+* The dragons' weapon, because they were originally spec'd for Strength, but the weapon was Finesse.
+* The dragon Lightning Ball attack, because...I forget why. But, I'm sure it was a good reason.
 * All versions of Battle Stomp, because I hated how desync'd its original audio was.
 * Many, many creature RootTemplates for GM and Story, because I'm fixing all the erroneous explosion models.
 * The fish bone RootTemplate, because why the heck does that thing have collision?
