@@ -10,10 +10,11 @@ Named characters, specific creatures, and otherwise non-templates who are ready 
 
 * Red Prince
 * Sadha
-* Dragons
+* Dark Dragon & Frost Dragon
+* The Devourer & Undead Dragon - *ArmorSet mod only*
 * Slane the Dragon Knight
-* Ultimate Incarnate - a self-infusing incarnate. Has two dummy skills that you should remove so the added skills take their place
 * Almira
+* Ultimate Incarnate - a self-infusing incarnate. Has two dummy skills that you should remove so the added skills take their place
 * Rhino - has a [collision] version that has a small collision radius for easier navigation
 
 ## Giant Templates
