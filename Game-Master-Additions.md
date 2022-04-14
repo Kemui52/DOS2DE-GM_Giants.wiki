@@ -32,3 +32,9 @@ Found under the ***Quest Items*** category. These are amulets, rings, and other 
 
 * Invulnerability Amulet
 * Immunity Ring
+
+# Statuses
+
+Found inside the status listing when you press T while highlighting a character.
+
+* Gigantic - kills everyone near the character, making it feel like they're being trampled underfoot. The number is the radius of the aura, so pick what feels best.
