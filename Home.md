@@ -1,5 +1,15 @@
 This is the wiki, where I'll try to document my mods so you can see what's in 'em. Please view the list to the right to navigate the pages.
 
+## Mod Descriptions
+
+### Kemui's GM Giants: Kemui_GM_Mod
+
+This is the main mod, containing all the base resources and changes. My other mods will inherit from this one, so this should go above them in the load order. Also, this mod must be *below* any other mod that edits the GM dragons (e.g. ZarkavianMods GM Assets) or any other mod overrides listed below that you find important.
+
+### Kemui's GM Giants - Armor Set Pack: Kemui_GM_ArmorSet
+
+This mod contains all the things that rely on the Armor Sets gift bag content, as well as loads it into GM mode. This needs to be a separate mod because the modkit doesn't come with the Armor Sets source files, which causes it to crash when loading story maps.
+
 ## Known Issues
 
 * GM mode is unable to remember the effects of certain statuses, mainly causing the Ultimate Incarnate to lose its infused skills and resistances when it's reloaded. You'll just have to re-apply them when you reopen the map it's in.
@@ -12,7 +22,7 @@ Care was taken to remove unnecessary overrides in the stats, but others are stil
 
 * The two Game Master dragon RootTemplates, because I can't undo RootTemplate overrides.
 * The dragons' weapon, because they were originally spec'd for Strength, but the weapon was Finesse.
-* The dragon Lightning Ball attack, because...I forget why. But, I'm sure it was a good reason.
+* The dragon Lightning Ball attack, because I wanted to fix its icon.
 * All versions of Battle Stomp, because I hated how desync'd its original audio was.
 * Many, many creature RootTemplates for GM and Story, because I'm fixing all the erroneous explosion models.
 * The fish bone RootTemplate, because why the heck does that thing have collision?
