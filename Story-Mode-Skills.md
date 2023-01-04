@@ -19,3 +19,7 @@ This is a listing of skills you might want to add through Story mode. If you're 
 ``Target_RockSpikes_GTS`` - Earth magic that deals physical damage and explodes targets.
 
 ``Quake_Earthquake_GTS`` - Devastating earthquake that deals physical damage. And explodes targets.
+
+``Summon_Incarnate_GTS`` - Summons the Ultimate Incarnate.
+
+``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. UNFINISHED, has no skills. Requires ArmorSets mod.
