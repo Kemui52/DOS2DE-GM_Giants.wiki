@@ -2,7 +2,7 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Target_Overpower_GTS`` - The common skill for smashing opponents.
 
-``Target_CrushCorpse_GTS`` - A skill for smashing a corpse. Y'know, if you're weird like me.
+``Target_CrushCorpse_GTS`` - A skill for smashing a corpse. Y'know, for when you're feeling really smash-happy.
 
 ``Jump_PhoenixDive_GTS`` - Movement skill for getting around tight spaces. Also deals damage.
 
