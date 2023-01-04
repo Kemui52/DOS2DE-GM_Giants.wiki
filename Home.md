@@ -2,13 +2,17 @@ This is the wiki, where I'll try to document my mods so you can see what's in 'e
 
 ## Mod Descriptions
 
-### Kemui's GM Giants: Kemui_GM_Mod
+### Kemui Giants Mod: ``Kemui_GM_Mod``
 
 This is the main mod, containing all the base resources and changes. My other mods will inherit from this one, so this should go above them in the load order. Also, this mod must be *below* any other mod that edits the GM dragons (e.g. ZarkavianMods GM Assets) or any other mod overrides listed below that you find important.
 
-### Kemui's GM Giants - Armor Set Pack: Kemui_GM_ArmorSet
+### Kemui Giants: ArmorSet Pack: ``Kemui_GM_ArmorSet``
 
 This mod contains all the things that rely on the Armor Sets gift bag content, as well as loads it into GM mode. This needs to be a separate mod because the modkit doesn't come with the Armor Sets source files, which causes it to crash when loading story maps.
+
+### Kemui Giants: Story Resizes
+
+These mods will resize a playable character in Story mode, including all the buffs that comes with. Except the skills. I'm not sure how to elegantly add skills in Story mode, so I'm relying on EXIM: Character Importer/Exporter to do that since it's a one-time thing.
 
 ## Known Issues
 
@@ -27,3 +31,4 @@ Care was taken to remove unnecessary overrides in the stats, but others are stil
 * Many, many creature RootTemplates for GM and Story, because I'm fixing all the erroneous explosion models.
 * The fish bone RootTemplate, because why the heck does that thing have collision?
 * Banish Summon skills, because I don't want the possibility of enemies insta-removing my monster summons.
+* Arena weapons, because I saw them appearing in Story loot and hope setting them to level 99 will fix that.
