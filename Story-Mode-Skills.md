@@ -2,17 +2,23 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Target_Overpower_GTS`` - The common skill for smashing opponents.
 
+``Target_Overpower_Human_GTS`` - Overpower adjusted for Human characters.
+
 ``Target_CrushCorpse_GTS`` - A skill for smashing a corpse. Y'know, for when you're feeling really smash-happy.
+
+``Target_CrushCorpse_Human_GTS`` - Human character adjustment.
 
 ``Jump_PhoenixDive_GTS`` - Movement skill for getting around tight spaces. Also deals damage.
 
 ``Target_Provoke_GTS`` - Lightly damages a target in an attempt to make them attack you.
 
+``Target_Restoration_GTS`` - A simple 50% heal for when you just don't want to rely on typical healing.
+
 ``Cone_Flamebreath_GTS`` - The Lizard flamebreath adapted for 2x giants.
 
 ``Cone_GroundSmash_GTS`` - Ground Smash with adjusted AoE.
 
-``Cone_GroundSmash_Human_GTS`` - Ground Smash adjusted for Human characters.
+``Cone_GroundSmash_Human_GTS`` - Human character adjustment.
 
 ``Projectile_BouncingShield_GTS`` - Shield Toss, except it explodes killed targets.
 
@@ -22,4 +28,4 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Summon_Incarnate_GTS`` - Summons the Ultimate Incarnate.
 
-``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. UNFINISHED, has no skills. Requires ArmorSets mod.
+``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. *UNFINISHED*, has no skills. Requires **ArmorSets** mod.
