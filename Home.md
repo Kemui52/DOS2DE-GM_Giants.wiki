@@ -32,4 +32,4 @@ Care was taken to remove unnecessary overrides in the stats, but others are stil
 * Many, many creature RootTemplates for GM and Story, because I'm fixing all the erroneous explosion models.
 * The fish bone RootTemplate, because why the heck does that thing have collision?
 * Banish Summon skills, because I don't want the possibility of enemies insta-removing my monster summons.
-* Arena weapons, because I saw them appearing in Story loot and hope setting them to level 99 will fix that.
+* Arena weapons and items, because I saw them appearing in Story loot and they really shouldn't. (Does not seem to affect Arena loot because the Story versions of the scrolls will appear instead, and the only difference between them is a single categorization tag)
