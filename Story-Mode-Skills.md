@@ -1,4 +1,4 @@
-This is a listing of skills you might want to add through Story mode. If you're reading this, you should be using the [Character Importer/Exporter](https://steamcommunity.com/sharedfiles/filedetails/?id=2006677782) to add these skills to your Story character. After exporting, there should be a .charsave file with your character's name in your save directory's Osiris Data folder. Open it in a text editor and scroll all the way down to the bottom; your character's skill should be there. After editing, you should be good to import. Watch out for the trailing comma!
+This is a listing of skills you might want to add through Story mode. If you're reading this, you should be using the [Character Importer/Exporter](https://steamcommunity.com/sharedfiles/filedetails/?id=2006677782) to add these skills to your Story character. After exporting, there should be a .charsave file with your character's name in your save directory's Osiris Data folder. Open it in a text editor and scroll all the way down to the bottom; your character's skills should be there. After editing, you should be good to import. Take note of the trailing commas when editing!
 
 ``Target_Overpower_GTS`` - The common skill for smashing opponents.
 
@@ -20,11 +20,13 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Cone_GroundSmash_Human_GTS`` - Human character adjustment.
 
-``Projectile_BouncingShield_GTS`` - Shield Toss, except it explodes killed targets.
+``Projectile_BouncingShield_GTS`` - Shield Toss, except its impact explodes killed targets.
 
-``Target_RockSpikes_GTS`` - Earth magic that deals physical damage and explodes targets.
+``Shout_Whirlwind_GTS`` - Whirlwind with the added effect of exploding killed targets.
 
-``Quake_Earthquake_GTS`` - Devastating earthquake that deals physical damage. And explodes targets.
+``Target_RockSpikes_GTS`` - Earth magic that deals physical damage. And explodes targets.
+
+``Quake_Earthquake_GTS`` - Devastating earthquake that deals physical damage...and explodes targets.
 
 ``Summon_Incarnate_GTS`` - Summons the Ultimate Incarnate.
 
