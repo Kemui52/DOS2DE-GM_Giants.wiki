@@ -30,4 +30,10 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Summon_Incarnate_GTS`` - Summons the Ultimate Incarnate.
 
-``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. *UNFINISHED*, has no skills. Requires **ArmorSets** mod.
+``Summon_DragonDark_GTS`` - Summons a black dragon.
+
+``Summon_DragonFrost_GTS`` - Summons a frost dragon.
+
+``Summon_Rhino_GTS`` - Summons a giant rhino.
+
+``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. Requires **ArmorSets** mod. (Has a fixed Level 17 weapon because the game doesn't know how to autolevel it)
