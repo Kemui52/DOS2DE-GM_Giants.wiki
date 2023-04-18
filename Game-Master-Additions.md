@@ -16,12 +16,13 @@ Named characters, specific creatures, and otherwise non-templates who are ready 
 * Almira
 * Ultimate Incarnate - a self-infusing incarnate. Has two dummy skills that you should remove so the added skills take their place
 * Rhino - has a [collision] version that has a small collision radius for easier navigation
+* Tiger
 
 ## Giant Templates
 
 Race bases for creating a custom look for a giant.
 
-* Undead Lizards
+* Undead Lizards and Human
 * Yes, I'll add the rest eventually
 
 # Items
