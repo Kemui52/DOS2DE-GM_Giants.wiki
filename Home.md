@@ -20,7 +20,7 @@ These mods will resize a playable character in Story mode, including all the buf
 * NPCs in general cannot reliably wear headgear. You can't even wear one and toggle it off. This, too, is an issue with the game itself.
 * Headgear are also not placed well on giant players. Nothing can be done about this, either, so toggle off helmets on players. This is quite silly considering the Source Collar fits on just fine.
 * Certain status FX reveal the hidden equipment the Rhino used to carry. There's no way I can fix this unless I can delete the objects from the GR2 model.
-* Sometimes the humanoid giants placed in GM mode will have the wrong gender voice grunts. I have no clue why this happens, this game is kinda broken.
+* Sometimes the humanoid giants placed in GM mode will have the wrong gender voice grunts. I have no clue why this happens, this game is kinda broken. This glitch happens with regular GM NPCs, too, apparently.
 
 ## Mod Overrides
 Care was taken to remove unnecessary overrides in the stats, but others are still present for one reason or another.
@@ -33,3 +33,4 @@ Care was taken to remove unnecessary overrides in the stats, but others are stil
 * The fish bone RootTemplate, because why the heck does that thing have collision?
 * Banish Summon skills, because I don't want the possibility of enemies insta-removing my monster summons.
 * Arena weapons and items, because I saw them appearing in Story loot and they really shouldn't. (Does not seem to affect Arena loot because the Story versions of the scrolls will appear instead, and the only difference between them is a single organization tag)
+* The Disarmed/Atrophy status, because it probably should be resisted by DisarmedImmunity.
