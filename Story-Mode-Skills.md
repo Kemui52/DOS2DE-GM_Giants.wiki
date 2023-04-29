@@ -38,6 +38,10 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Summon_DragonFrost_GTS`` - Summons a frost dragon.
 
+``Summon_DragonDevourer_GTS`` - Summons the Devourer. Requires **ArmorSets** mod.
+
+``Summon_DragonUndead_GTS`` - Summons an undead dragon. Requires **ArmorSets** mod.
+
 ``Summon_Rhino_GTS`` - Summons a giant rhino.
 
 ``Summon_Tiger_GTS`` - Summons a giant tiger.
