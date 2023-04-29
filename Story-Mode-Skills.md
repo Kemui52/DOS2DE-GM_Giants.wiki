@@ -40,4 +40,6 @@ This is a listing of skills you might want to add through Story mode. If you're 
 
 ``Summon_Rhino_GTS`` - Summons a giant rhino.
 
+``Summon_Tiger_GTS`` - Summons a giant tiger.
+
 ``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. Requires **ArmorSets** mod. (Has a fixed Level 17 weapon because the game doesn't know how to autolevel it)
