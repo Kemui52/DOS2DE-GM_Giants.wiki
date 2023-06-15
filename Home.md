@@ -21,6 +21,7 @@ These mods will resize a playable character in Story mode, including all the buf
 * Headgear are also not placed well on giant players. Nothing can be done about this, either, so toggle off helmets on players. This is quite silly considering the Source Collar fits on just fine.
 * Certain status FX reveal the hidden equipment the Rhino used to carry. There's no way I can fix this unless I can delete the objects from the GR2 model.
 * Sometimes the humanoid giants placed in GM mode will have the wrong gender voice grunts. I have no clue why this happens, this game is kinda broken. This glitch happens with regular GM NPCs, too, apparently.
+* Loading a save while already in Story mode may cause the game to forget modded animations somehow. Not sure what caused this, since it was consistently happening, then fixed itself.
 
 ## Mod Overrides
 Care was taken to remove unnecessary overrides in the stats, but others are still present for one reason or another.
