@@ -48,4 +48,16 @@ If you're reading this, you should be using the [Character Importer/Exporter](ht
 
 ``Summon_Tiger_GTS`` - Summons a giant tiger.
 
+``Summon_Troll_GTS`` - Summons a giant forest troll.
+
+``Summon_TrollFire_GTS`` - Summons a giant fire troll.
+
+``Summon_TrollUndead_GTS`` - Summons Kedelon the Bone Crusher.
+
+``Summon_TrollVoid_GTS`` - Summons a giant void brute/troll/soldier.
+
+``Summon_RedPrincess_GTS`` - Summons the Red Princess in giant form.
+
+``Summon_Almira_GTS`` - Summons Almira in giant form.
+
 ``Shout_DragonUndeadMorph_GTS`` - Transform into a skeletal dragon. Requires **ArmorSets** mod. (Has a fixed Level 17 weapon because the game doesn't know how to autolevel it)
